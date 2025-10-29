@@ -1,0 +1,17 @@
+{
+    "name": "pablo/pc",
+    "type": "project",
+    "autoload": {
+        "psr-4": {
+            "Pablo\\Pc\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Psenande",
+            "email": "pablosenandesen@gmail.com"
+        }
+    ],
+    "minimum-stability": "stable",
+    "require": {}
+}
